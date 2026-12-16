@@ -1,0 +1,37 @@
+{
+  "name": "懂片帝接口（公网）",
+  "wallpaper": "",
+  "spider": "",
+  "logo": "",
+  "sites": [
+    {
+      "key": "dongpian",
+      "name": "懂片帝",
+      "type": 1,
+      "api": "https://YOUR-WORKER.workers.dev/tvbox/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 30,
+      "ext": ""
+    }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ],
+  "lives": [],
+  "ads": [],
+  "warning": "把 api 里的 YOUR-WORKER 换成你自己部署的 Cloudflare Worker 域名后，这个配置在任何网络下都能用"
+}

@@ -1,0 +1,7 @@
+name = "dongpian-tvbox"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# 部署： npm i -g wrangler && wrangler login && wrangler deploy
+# 或者把 worker.js 的内容直接粘贴到 Cloudflare 控制台的 Worker 编辑器里。

@@ -1,0 +1,37 @@
+{
+  "name": "懂片帝接口（本机）",
+  "wallpaper": "",
+  "spider": "",
+  "logo": "",
+  "sites": [
+    {
+      "key": "dongpian",
+      "name": "懂片帝",
+      "type": 1,
+      "api": "http://192.168.0.108:9978/tvbox/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 30,
+      "ext": ""
+    }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ],
+  "lives": [],
+  "ads": [],
+  "warning": "懂片帝接口由本机中转，电脑需保持开机并运行 server.mjs"
+}

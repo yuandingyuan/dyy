@@ -1,0 +1,14 @@
+{
+  "name": "dongpian-tvbox",
+  "version": "1.0.0",
+  "description": "懂片帝 (dongpian.ai) 的 TVBox / 影视仓 兼容接口中转",
+  "type": "module",
+  "main": "worker.js",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["tvbox", "影视仓", "dongpian", "cms"],
+  "license": "MIT"
+}
